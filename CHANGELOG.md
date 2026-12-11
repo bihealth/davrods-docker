@@ -1,5 +1,9 @@
 # Davrods-Docker Changelog
 
+## v4.3.5_1.5.2-2 (2026-12-11)
+
+- Rebuild to bump Apache version (#21)
+
 ## v4.3.5_1.5.2-1 (2026-07-27)
 
 - Upgrade to iRODS v4.3.5 (#16)
